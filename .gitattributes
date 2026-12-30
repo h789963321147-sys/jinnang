@@ -1,0 +1,5 @@
+* text=auto eol=lf
+*.woff2 binary
+*.jpg binary
+# 詩庫有指紋，一個位元組都不能動
+docs/data/*.txt -text
