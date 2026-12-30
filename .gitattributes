@@ -3,3 +3,7 @@
 *.jpg binary
 # 詩庫有指紋，一個位元組都不能動
 docs/data/*.txt -text
+
+# docs/ 是網站本體，不是說明文件，語言統計要算進去
+docs/** linguist-documentation=false
+docs/js/tables.js linguist-generated
